@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Central London Christmas Lights Walk</title>
+    <meta
+      name="description"
+      content="Self-guided map for discovering every major Christmas light display in central London, starting at Green Park."
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-sA+4J7mP5y7mHkYaEoO0F5wV3QYviJk1t9f2V5wW0jM="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title-group">
+        <p class="eyebrow">Green Park ➜ Southbank</p>
+        <h1>Central London Christmas Lights Walk</h1>
+        <p>
+          Follow this evening route from Green Park through Mayfair, Soho, Covent Garden and the
+          Southbank to catch every big light switch-on of the season. Tap a stop to zoom the map,
+          or filter by the type of display.
+        </p>
+      </div>
+      <div class="controls">
+        <label class="filter">
+          <span>Highlight</span>
+          <select id="category-filter"></select>
+        </label>
+        <div id="route-meta" class="meta-card" aria-live="polite"></div>
+      </div>
+    </header>
+    <main>
+      <section id="map" role="img" aria-label="Map of central London Christmas lights"></section>
+      <aside class="list-panel">
+        <h2>Stops in order</h2>
+        <div id="lights-list" aria-live="polite"></div>
+      </aside>
+    </main>
+    <footer>
+      <p>
+        Data is curated manually from West End BID announcements (Nov 2025). Times can change for
+        events or extreme weather&mdash;always check individual websites before you go.
+      </p>
+    </footer>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
